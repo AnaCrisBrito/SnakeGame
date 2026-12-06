@@ -83,4 +83,4 @@ Itens identificados, mas mantidos para não alterar o comportamento original:
 
 ## Créditos
 
-Projeto original por [Leandro L.](https://leandrols.github.io) — [repositório original](https://github.com/LeandroLS/SnakeGame). Versão refatorada para a disciplina de Construção de Software de Sistemas Para Internet.
+Projeto original por [Leandro L.](https://leandrols.github.io) — [repositório original](https://github.com/LeandroLS/SnakeGame). Versão refatorada para a disciplina de Construção de Software de Sistemas Para Internet por Ana Cristina, Nycolas e João Victor.
